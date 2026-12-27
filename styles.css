@@ -41,9 +41,9 @@ button, input, textarea, select { font: inherit; }
 .header-cta { display: inline-flex; align-items: center; gap: 18px; padding: 13px 17px; background: var(--ink); color: white; border-radius: 2px; transition: background .2s; }
 .header-cta:hover, .button-dark:hover { background: #4a4740; }
 .header-cta, .footer-link, .text-link { position: relative; }
-.header-cta::before, .header-cta::after { position: absolute; width: 8px; height: 7px; content: ""; border: 1px solid rgba(255,255,255,.75); border-radius: 80% 20% 80% 20%; opacity: .8; }
-.header-cta::before { left: -5px; top: 8px; transform: rotate(-30deg); }
-.header-cta::after { right: -5px; bottom: 8px; transform: rotate(150deg); }
+.header-cta::before { position: absolute; width: 22px; height: 22px; left: 6px; content: ""; background: url("assets/dragonfly-logo-mark.png") center / contain no-repeat; filter: brightness(0) invert(1); }
+.header-cta { padding-left: 34px; }
+.header-cta::after { display: none; }
 
 .hero { min-height: 550px; display: grid; grid-template-columns: 1fr .94fr; align-items: center; padding-top: 35px; padding-bottom: 48px; gap: 58px; }
 .hero-copy { padding-top: 6px; }
@@ -53,9 +53,12 @@ h1, h2, h3, p { margin-top: 0; }
 .hero h1, .intro h2, .gallery-heading h2, .custom-copy h2 { margin-bottom: 22px; font-family: var(--serif); font-weight: 700; letter-spacing: -2.2px; line-height: 1.08; text-wrap: balance; }
 .hero h1 { max-width: 510px; font-size: clamp(50px, 6vw, 75px); }
 h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, var(--lilac)); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+.intro h2, .gallery-heading h2, .custom-copy h2 { color: #5633a6; }
 .hero-description { max-width: 390px; margin-bottom: 27px; color: #505c70; font-size: 14px; line-height: 1.78; }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 40px; min-height: 47px; padding: 0 18px; border: 0; border-radius: 2px; font-size: 11px; font-weight: 600; cursor: pointer; }
 .button-dark { background: var(--ink); color: white; transition: background .2s; }
+.dragonfly-mark-button { gap: 14px; }
+.dragonfly-mark-button::before { width: 28px; height: 28px; content: ""; background: url("assets/dragonfly-logo-mark.png") center / contain no-repeat; filter: brightness(0) invert(1); }
 .hero-footnote { display: flex; gap: 10px; align-items: center; margin-top: 36px; color: #6b675f; font-size: 10px; }
 .mini-star { color: var(--orange); font-size: 18px; }
 
@@ -118,13 +121,13 @@ h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, v
 .gallery-card-peach { background: #ff9e62; }
 .gallery-card-green { background: #d9dfbd; }
 .gallery-card-blue { background: #4cc4d7; }
-.sample { position: relative; display: grid; height: 245px; overflow: hidden; place-items: center; }
+.sample { position: relative; display: grid; height: 320px; overflow: hidden; place-items: center; }
 .sample-photo { background: #edf7fa; }
 .sample-photo img { width: 100%; height: 100%; object-fit: cover; }
-.sample-real { background: #f8fbfb; }
-.sample-real img { width: 100%; height: 100%; object-fit: cover; }
-.sample-138 img { object-position: center 53%; }
-.sample-robot img { object-position: center 52%; }
+.sample-real { background: #fffdf8; }
+.sample-real img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.sample-138 img { object-position: center; }
+.sample-robot img { object-position: center; }
 .sample-pattern { background: #edf7fa; }
 .sample-pattern img { width: 100%; height: 100%; object-fit: cover; }
 .sample-logo { background: #f8fbfb; }
@@ -137,7 +140,8 @@ h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, v
 .sample-wave::after { position: absolute; width: 56px; height: 56px; content: ""; border-radius: 50%; background: #f2cf69; }
 .sample-checker { background-color: #e5dfc8; background-image: linear-gradient(45deg, #546b57 25%, transparent 25%), linear-gradient(-45deg, #546b57 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #546b57 75%), linear-gradient(-45deg, transparent 75%, #546b57 75%); background-position: 0 0, 0 25px, 25px -25px, -25px 0; background-size: 50px 50px; }
 .sample-checker span { width: 107px; height: 107px; border: 20px solid #f26b43; border-radius: 50% 40% 55% 43%; background: #e5dfc8; }
-.gallery-label { display: flex; justify-content: space-between; padding: 13px 4px 3px; color: #24314a; font-size: 11px; font-weight: 800; }
+.gallery-label { display: flex; justify-content: space-between; padding: 13px 4px 3px; color: #2c1d72; font-size: 12px; font-weight: 800; }
+.gallery-label > span:last-child { color: #ef4f96; }
 .gallery-label > span:last-child { color: var(--orange); font-size: 14px; }
 .gallery-note { display: flex; gap: 10px; align-items: center; margin: 23px 0 0; color: var(--muted); font-size: 10px; }
 .gallery-note > span { color: var(--orange); font-size: 15px; }
@@ -161,13 +165,15 @@ h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, v
 .quick-order-text { margin: 22px 0 24px; color: #535d70; font-size: 13px; line-height: 1.75; }
 .dragonfly-button { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 0; font-weight: 700; transition: transform .2s, filter .2s, box-shadow .2s; }
 .dragonfly-button:hover { transform: translateY(-3px); filter: saturate(1.12); }
-.dragonfly-primary { width: 100%; min-height: 58px; gap: 28px; border-radius: 50%; background: linear-gradient(135deg, #f84b32, #ec5aa8 55%, #7c66df); color: white; box-shadow: 0 10px 22px rgba(248,75,50,.24); font-size: 13px; letter-spacing: .2px; }
-.dragonfly-primary::before { width: 1px; height: 46px; content: ""; position: absolute; left: 50%; background: rgba(255,255,255,.8); transform: rotate(16deg); }
+.dragonfly-primary { width: 100%; min-height: 58px; gap: 14px; border-radius: 50%; background: linear-gradient(135deg, #f84b32, #ec5aa8 55%, #7c66df); color: white; box-shadow: 0 10px 22px rgba(248,75,50,.24); font-size: 13px; letter-spacing: .2px; }
+.dragonfly-primary::before { display: none; }
+.dragonfly-mark { width: 42px; height: 42px; object-fit: contain; filter: brightness(0) invert(1); }
 .dragonfly-wing { width: 42px; height: 21px; border: 2px solid rgba(255,255,255,.82); border-radius: 85% 15% 85% 15%; }
 .wing-left { transform: rotate(-18deg); }
 .wing-right { transform: rotate(198deg); }
 .quick-contact-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
 .dragonfly-small { min-height: 43px; gap: 10px; border: 2px solid var(--blue); border-radius: 46% 54% 48% 52%; background: #effaff; color: var(--ink); font-size: 10px; }
+.dragonfly-small::before { width: 22px; height: 22px; content: ""; background: url("assets/dragonfly-logo-mark.png") center / contain no-repeat; }
 .dragonfly-small:nth-child(2), .dragonfly-small:nth-child(4) { border-color: var(--yellow); background: #fff8cf; }
 .contact-panel { margin-top: 20px; padding-top: 15px; border-top: 1px solid #e8e3d9; }
 .contact-heading { margin: 0 0 10px; font-size: 10px; font-weight: 700; }
@@ -179,7 +185,8 @@ h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, v
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .footer-wordmark { font-size: 18px; }
 .footer-inner > p { margin: 0; color: var(--muted); font-size: 9px; }
-.footer-link { font-size: 10px; font-weight: 700; }
+.footer-link { display: inline-flex; align-items: center; gap: 8px; color: #5633a6; font-size: 11px; font-weight: 800; }
+.footer-link::before { width: 24px; height: 24px; content: ""; background: url("assets/dragonfly-logo-mark.png") center / contain no-repeat; }
 .copyright { color: #8a857b; font-size: 9px; }
 
 @media (min-width: 1500px) { .hero { min-height: 600px; } }
@@ -196,7 +203,7 @@ h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, v
   .intro-content { gap: 35px; }
   .custom-layout { gap: 35px; }
   .order-card { padding: 23px; }
-  .sample { height: 190px; }
+  .sample { height: 260px; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 620px) {
@@ -226,7 +233,7 @@ h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, v
   .gallery-heading { display: block; margin-bottom: 20px; }
   .gallery-heading > p { max-width: 370px; margin-top: 5px; }
   .gallery-grid { grid-template-columns: 1fr; gap: 12px; }
-  .sample { height: 230px; }
+  .sample { height: 260px; }
   .custom-section { padding-top: 60px; padding-bottom: 63px; }
   .custom-layout { grid-template-columns: 1fr; gap: 25px; margin-top: 22px; }
   .custom-copy h2 { font-size: 53px; }
