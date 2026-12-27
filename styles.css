@@ -168,7 +168,7 @@ h1 em, h2 em { background: linear-gradient(135deg, var(--orange), #ef4f96 48%, v
 .wing-right { transform: rotate(198deg); }
 .quick-contact-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
 .dragonfly-small { min-height: 43px; gap: 10px; border: 2px solid var(--blue); border-radius: 46% 54% 48% 52%; background: #effaff; color: var(--ink); font-size: 10px; }
-.dragonfly-small:nth-child(2) { border-color: var(--yellow); background: #fff8cf; }
+.dragonfly-small:nth-child(2), .dragonfly-small:nth-child(4) { border-color: var(--yellow); background: #fff8cf; }
 .contact-panel { margin-top: 20px; padding-top: 15px; border-top: 1px solid #e8e3d9; }
 .contact-heading { margin: 0 0 10px; font-size: 10px; font-weight: 700; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 8px; }
