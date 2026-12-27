@@ -1,0 +1,16 @@
+{
+  "name": "Pile & Pixel",
+  "short_name": "Pile & Pixel",
+  "description": "Custom hand-tufted rugs made to your idea.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffaf1",
+  "theme_color": "#18263d",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

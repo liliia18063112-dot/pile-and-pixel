@@ -20,3 +20,11 @@ Then open <http://localhost:8000>.
 - SEO title, description, canonical URL, Open Graph metadata, sitemap, robots.txt, and structured Store data.
 
 GitHub Pages URL: <https://liliia18063112-dot.github.io/pile-and-pixel/>
+
+## Official contacts
+
+- Telegram: <https://t.me/pile_pixel>
+- Instagram: <https://www.instagram.com/pile_pixel?lqvp=MXNlaHlqMHNpem5tcg==>
+- TikTok: <https://www.tiktok.com/@pilepixel2>
+- Facebook: <https://www.facebook.com/share/19DVDjAVDZ/>
+- Phone: +48 503 809 103
