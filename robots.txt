@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liliia18063112-dot.github.io/pile-and-pixel/sitemap.xml
